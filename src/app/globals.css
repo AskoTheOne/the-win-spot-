@@ -1,0 +1,195 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.bg-gradient-radial {
+  background: radial-gradient(var(--tw-gradient-stops));
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 222.2 84% 4.9%;
+    --card: 0 0% 100%;
+    --card-foreground: 222.2 84% 4.9%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 222.2 84% 4.9%;
+    --primary: 222.2 47.4% 11.2%;
+    --primary-foreground: 210 40% 98%;
+    --secondary: 210 40% 96.1%;
+    --secondary-foreground: 222.2 47.4% 11.2%;
+    --muted: 210 40% 96.1%;
+    --muted-foreground: 215.4 16.3% 46.9%;
+    --accent: 210 40% 96.1%;
+    --accent-foreground: 222.2 47.4% 11.2%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 214.3 31.8% 91.4%;
+    --input: 214.3 31.8% 91.4%;
+    --ring: 222.2 84% 4.9%;
+    --chart-1: 12 76% 61%;
+    --chart-2: 173 58% 39%;
+    --chart-3: 197 37% 24%;
+    --chart-4: 43 74% 66%;
+    --chart-5: 27 87% 67%;
+    --radius: 0.5rem;
+  }
+  .dark {
+    --background: 222.2 84% 4.9%;
+    --foreground: 210 40% 98%;
+    --card: 222.2 84% 4.9%;
+    --card-foreground: 210 40% 98%;
+    --popover: 222.2 84% 4.9%;
+    --popover-foreground: 210 40% 98%;
+    --primary: 210 40% 98%;
+    --primary-foreground: 222.2 47.4% 11.2%;
+    --secondary: 217.2 32.6% 17.5%;
+    --secondary-foreground: 210 40% 98%;
+    --muted: 217.2 32.6% 17.5%;
+    --muted-foreground: 215 20.2% 65.1%;
+    --accent: 217.2 32.6% 17.5%;
+    --accent-foreground: 210 40% 98%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 217.2 32.6% 17.5%;
+    --input: 217.2 32.6% 17.5%;
+    --ring: 212.7 26.8% 83.9%;
+    --chart-1: 220 70% 50%;
+    --chart-2: 160 60% 45%;
+    --chart-3: 30 80% 55%;
+    --chart-4: 280 65% 60%;
+    --chart-5: 340 75% 55%;
+  }
+}
+
+
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+  
+  /* Apply Noto Kufi Arabic for Arabic language */
+  html[lang="ar"],
+  html[lang="ar"] body {
+    font-family: var(--font-noto-kufi), var(--font-geist-sans), sans-serif;
+  }
+  html[lang="ar"] .font-sans {
+    font-family: var(--font-noto-kufi), var(--font-geist-sans), sans-serif !important;
+  }
+}
+
+/* ── CLS Prevention Utilities ─────────────────────────────────── */
+
+/* Ensure videos inside aspect-ratio containers never cause reflow */
+video {
+  aspect-ratio: attr(width) / attr(height);
+}
+
+/* Prevent content-visibility layout jumps for below-fold sections */
+.cls-contain {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 500px;
+}
+
+/* Prevent FOIT for any third-party @font-face that forgot display: swap */
+@font-face {
+  font-display: swap !important;
+}
+
+/* ── Landing Page Polish Utilities ────────────────────────────── */
+
+/* 1. Typography: tighten headline letter-spacing */
+.landing-headline {
+  letter-spacing: -0.03em;
+}
+
+/* 1. Typography: dim subtitle/body text for headline contrast */
+.landing-subtitle {
+  opacity: 0.55;
+}
+
+/* 6. Section labels: 11px, wide tracking, accent-colored */
+.landing-section-label {
+  font-size: 11px;
+  letter-spacing: 0.15em;
+}
+
+/* 4. CTA button glow */
+.cta-glow {
+  box-shadow: 0 0 20px rgba(147, 51, 234, 0.25), 0 0 60px rgba(147, 51, 234, 0.08);
+  transition: all 0.25s ease;
+}
+.cta-glow:hover {
+  box-shadow: 0 0 30px rgba(147, 51, 234, 0.45), 0 0 80px rgba(147, 51, 234, 0.15);
+  transform: translateY(-2px);
+}
+.cta-glow:active {
+  transform: translateY(0px);
+}
+
+/* 7. Hero glow: soft radial behind headline */
+.hero-glow {
+  position: absolute;
+  top: -20%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 600px;
+  height: 400px;
+  background: radial-gradient(ellipse at center, rgba(147, 51, 234, 0.18) 0%, transparent 70%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* 8. Step number circle shadow */
+.step-number-shadow {
+  box-shadow: 0 4px 14px rgba(147, 51, 234, 0.4), 0 2px 6px rgba(147, 51, 234, 0.25);
+}
+
+/* 5. Floating badge keyframes — 4px travel, 3s duration */
+@keyframes badge-float-1 {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-4px); }
+}
+@keyframes badge-float-2 {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-4px); }
+}
+@keyframes badge-float-3 {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-4px); }
+}
+
+.badge-float-1 {
+  animation: badge-float-1 3s ease-in-out infinite;
+  animation-delay: 0s;
+}
+.badge-float-2 {
+  animation: badge-float-2 3s ease-in-out infinite;
+  animation-delay: 0.6s;
+}
+.badge-float-3 {
+  animation: badge-float-3 3s ease-in-out infinite;
+  animation-delay: 1.2s;
+}
+
+/* 3. Card border treatment */
+.landing-card {
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  background-color: rgba(255, 255, 255, 0.02);
+  transition: border-color 0.25s ease;
+}
+.landing-card:hover {
+  border-color: rgba(147, 51, 234, 0.2);
+}
