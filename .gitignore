@@ -26,6 +26,11 @@ yarn-debug.log*
 yarn-error.log*
 
 
+# env files & local credentials
+.env
+.env*.local
+users.md
+
 # vercel
 .vercel
 

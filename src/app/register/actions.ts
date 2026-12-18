@@ -90,6 +90,8 @@ export async function register(formData: FormData) {
 
   if (profileError) {
     console.error("Profile creation error:", profileError);
+    await supabaseAdmin.auth.admin.deleteUser(data.user.id);
+    return { error: `Account setup failed: ${profileError.message}` };
   }
 
   // 5. Sign in the newly created user so they have a session
