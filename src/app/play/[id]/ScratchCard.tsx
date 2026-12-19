@@ -101,7 +101,7 @@ export default function ScratchCard({
         };
 
         // Load the cover image
-        img.src = 'https://pechehisgrjqohnsegod.supabase.co/storage/v1/object/public/assets/scratch-cover.png';
+        img.src = 'https://zlfpphjlpttfjhvdkadu.supabase.co/storage/v1/object/public/assets/scratch-cover.png';
 
         // Select the winning prize
         const winner = selectWinner();

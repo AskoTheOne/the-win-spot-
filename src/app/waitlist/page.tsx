@@ -147,7 +147,7 @@ export default function WaitlistPage() {
                     {/* Logo Image */}
                     <div className="relative w-36 h-10">
                         <Image
-                            src={isDark ? 'https://pechehisgrjqohnsegod.supabase.co/storage/v1/object/public/assets/logo-light.png' : 'https://pechehisgrjqohnsegod.supabase.co/storage/v1/object/public/assets/logo-dark.png'}
+                            src={isDark ? 'https://zlfpphjlpttfjhvdkadu.supabase.co/storage/v1/object/public/assets/logo-light.png' : 'https://zlfpphjlpttfjhvdkadu.supabase.co/storage/v1/object/public/assets/logo-dark.png'}
                             alt="The Win Spot"
                             fill
                             className="object-contain"

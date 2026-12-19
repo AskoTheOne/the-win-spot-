@@ -23,7 +23,7 @@ export function Logo({ className, width = 120, height = 35, href = "/" }: { clas
         );
     }
 
-    const src = theme === "dark" ? "https://pechehisgrjqohnsegod.supabase.co/storage/v1/object/public/assets/logo-light.png" : "https://pechehisgrjqohnsegod.supabase.co/storage/v1/object/public/assets/logo-dark.png";
+    const src = theme === "dark" ? "https://zlfpphjlpttfjhvdkadu.supabase.co/storage/v1/object/public/assets/logo-light.png" : "https://zlfpphjlpttfjhvdkadu.supabase.co/storage/v1/object/public/assets/logo-dark.png";
 
     return (
         <Link href={href} className={className} aria-label="Home">

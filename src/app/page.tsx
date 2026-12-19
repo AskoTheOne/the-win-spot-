@@ -358,7 +358,7 @@ export default function LandingPage() {
                     fetchpriority="high"
                     className="absolute inset-0 w-full h-full object-cover"
                   >
-                    <source src="https://pechehisgrjqohnsegod.supabase.co/storage/v1/object/public/Videos/Hero_2.webm" type="video/webm" />
+                    <source src="https://zlfpphjlpttfjhvdkadu.supabase.co/storage/v1/object/public/Videos/Hero_2.webm" type="video/webm" />
                   </video>
 
                   {/* Floating video controls */}
@@ -545,7 +545,7 @@ export default function LandingPage() {
                   height={1080}
                   className="absolute inset-0 w-full h-full object-cover z-20 pointer-events-none"
                 >
-                  <source src="https://pechehisgrjqohnsegod.supabase.co/storage/v1/object/public/assets/Steps.mp4" type="video/mp4" />
+                  <source src="https://zlfpphjlpttfjhvdkadu.supabase.co/storage/v1/object/public/assets/Steps.mp4" type="video/mp4" />
                 </video>
               </div>
             </motion.div>
@@ -725,7 +725,7 @@ export default function LandingPage() {
                 <div className="flex-1 w-full flex flex-col sm:flex-row items-center justify-center gap-4 md:gap-10">
                   {/* Flyer (Larger) */}
                   <div className="relative w-72 sm:w-64 md:w-80 aspect-[1/1.4] rounded-xl overflow-hidden shadow-2xl shadow-black/50 border border-white/10 transform sm:-rotate-2 group-hover:rotate-0 transition-transform duration-500">
-                    <Image src="https://pechehisgrjqohnsegod.supabase.co/storage/v1/object/public/assets/Flayers/twinfragrance.png" alt="Twin Fragrance Flyer Design" fill sizes="(max-width: 640px) 288px, (max-width: 768px) 256px, 320px" className="object-cover" />
+                    <Image src="https://zlfpphjlpttfjhvdkadu.supabase.co/storage/v1/object/public/assets/Flayers/twinfragrance.png" alt="Twin Fragrance Flyer Design" fill sizes="(max-width: 640px) 288px, (max-width: 768px) 256px, 320px" className="object-cover" />
                   </div>
 
                   <div className="flex sm:flex-col items-center justify-center text-muted-foreground animate-pulse py-2 sm:py-0">
@@ -737,7 +737,7 @@ export default function LandingPage() {
                   <div className="relative w-44 sm:w-36 md:w-48 aspect-[1/2.1] rounded-[2rem] shadow-2xl shadow-black/50 border-[6px] border-slate-900 bg-slate-900 transform sm:rotate-2 group-hover:rotate-0 transition-transform duration-500">
                     {/* Screen */}
                     <div className="relative w-full h-full rounded-[1.5rem] overflow-hidden bg-background">
-                      <Image src="https://pechehisgrjqohnsegod.supabase.co/storage/v1/object/public/assets/Flayers/1.jpeg" alt="Twin Fragrance Game Interface" fill sizes="(max-width: 640px) 176px, (max-width: 768px) 144px, 192px" className="object-cover" />
+                      <Image src="https://zlfpphjlpttfjhvdkadu.supabase.co/storage/v1/object/public/assets/Flayers/1.jpeg" alt="Twin Fragrance Game Interface" fill sizes="(max-width: 640px) 176px, (max-width: 768px) 144px, 192px" className="object-cover" />
                     </div>
                   </div>
                 </div>
@@ -761,7 +761,7 @@ export default function LandingPage() {
                 <div className="flex-1 w-full flex flex-col sm:flex-row items-center justify-center gap-4 md:gap-10">
                   {/* Flyer (Larger) */}
                   <div className="relative w-72 sm:w-64 md:w-80 aspect-[1/1.4] rounded-xl overflow-hidden shadow-2xl shadow-black/50 border border-white/10 transform sm:-rotate-2 group-hover:rotate-0 transition-transform duration-500">
-                    <Image src="https://pechehisgrjqohnsegod.supabase.co/storage/v1/object/public/assets/Flayers/ihssane.png" alt="Scratch and Win Flyer Design" fill sizes="(max-width: 640px) 288px, (max-width: 768px) 256px, 320px" className="object-cover" />
+                    <Image src="https://zlfpphjlpttfjhvdkadu.supabase.co/storage/v1/object/public/assets/Flayers/ihssane.png" alt="Scratch and Win Flyer Design" fill sizes="(max-width: 640px) 288px, (max-width: 768px) 256px, 320px" className="object-cover" />
                   </div>
 
                   <div className="flex sm:flex-col items-center justify-center text-muted-foreground animate-pulse py-2 sm:py-0">
@@ -773,7 +773,7 @@ export default function LandingPage() {
                   <div className="relative w-44 sm:w-36 md:w-48 aspect-[1/2.1] rounded-[2rem] shadow-2xl shadow-black/50 border-[6px] border-slate-900 bg-slate-900 transform sm:rotate-2 group-hover:rotate-0 transition-transform duration-500">
                     {/* Screen */}
                     <div className="relative w-full h-full rounded-[1.5rem] overflow-hidden bg-background">
-                      <Image src="https://pechehisgrjqohnsegod.supabase.co/storage/v1/object/public/assets/Flayers/2.jpeg" alt="Scratch and Win Game Interface" fill sizes="(max-width: 640px) 176px, (max-width: 768px) 144px, 192px" className="object-cover" />
+                      <Image src="https://zlfpphjlpttfjhvdkadu.supabase.co/storage/v1/object/public/assets/Flayers/2.jpeg" alt="Scratch and Win Game Interface" fill sizes="(max-width: 640px) 176px, (max-width: 768px) 144px, 192px" className="object-cover" />
                     </div>
                   </div>
                 </div>
@@ -797,7 +797,7 @@ export default function LandingPage() {
                 <div className="flex-1 w-full flex flex-col sm:flex-row items-center justify-center gap-4 md:gap-10">
                   {/* Flyer (Larger) */}
                   <div className="relative w-72 sm:w-64 md:w-80 aspect-[1/1.4] rounded-xl overflow-hidden shadow-2xl shadow-black/50 border border-white/10 transform sm:-rotate-2 group-hover:rotate-0 transition-transform duration-500">
-                    <Image src="https://pechehisgrjqohnsegod.supabase.co/storage/v1/object/public/assets/Flayers/crusty.png" alt="Crusty Chicken Flyer Design" fill sizes="(max-width: 640px) 288px, (max-width: 768px) 256px, 320px" className="object-cover" />
+                    <Image src="https://zlfpphjlpttfjhvdkadu.supabase.co/storage/v1/object/public/assets/Flayers/crusty.png" alt="Crusty Chicken Flyer Design" fill sizes="(max-width: 640px) 288px, (max-width: 768px) 256px, 320px" className="object-cover" />
                   </div>
 
                   <div className="flex sm:flex-col items-center justify-center text-muted-foreground animate-pulse py-2 sm:py-0">
@@ -809,7 +809,7 @@ export default function LandingPage() {
                   <div className="relative w-44 sm:w-36 md:w-48 aspect-[1/2.1] rounded-[2rem] shadow-2xl shadow-black/50 border-[6px] border-slate-900 bg-slate-900 transform sm:rotate-2 group-hover:rotate-0 transition-transform duration-500">
                     {/* Screen */}
                     <div className="relative w-full h-full rounded-[1.5rem] overflow-hidden bg-background">
-                      <Image src="https://pechehisgrjqohnsegod.supabase.co/storage/v1/object/public/assets/Flayers/3.jpeg" alt="Crusty Chicken Game Interface" fill sizes="(max-width: 640px) 176px, (max-width: 768px) 144px, 192px" className="object-cover" />
+                      <Image src="https://zlfpphjlpttfjhvdkadu.supabase.co/storage/v1/object/public/assets/Flayers/3.jpeg" alt="Crusty Chicken Game Interface" fill sizes="(max-width: 640px) 176px, (max-width: 768px) 144px, 192px" className="object-cover" />
                     </div>
                   </div>
                 </div>
@@ -1041,7 +1041,7 @@ export default function LandingPage() {
 
                 {/* Author */}
                 <div className="flex items-center gap-3 pt-5 border-t border-border/50">
-                  <Image src="https://pechehisgrjqohnsegod.supabase.co/storage/v1/object/public/assets/avatar-sarah.png" alt={t('testimonial_1_name')} width={44} height={44} className="rounded-full object-cover ring-2 ring-purple-500/20" />
+                  <Image src="https://zlfpphjlpttfjhvdkadu.supabase.co/storage/v1/object/public/assets/avatar-sarah.png" alt={t('testimonial_1_name')} width={44} height={44} className="rounded-full object-cover ring-2 ring-purple-500/20" />
                   <div className="flex-1 min-w-0">
                     <div className="flex items-center gap-2">
                       <p className="font-semibold text-foreground text-sm">{t('testimonial_1_name')}</p>
@@ -1074,7 +1074,7 @@ export default function LandingPage() {
 
                 {/* Author */}
                 <div className="flex items-center gap-3 pt-5 border-t border-purple-500/10">
-                  <Image src="https://pechehisgrjqohnsegod.supabase.co/storage/v1/object/public/assets/avatar-marc.png" alt={t('testimonial_2_name')} width={44} height={44} className="rounded-full object-cover ring-2 ring-purple-500/30" />
+                  <Image src="https://zlfpphjlpttfjhvdkadu.supabase.co/storage/v1/object/public/assets/avatar-marc.png" alt={t('testimonial_2_name')} width={44} height={44} className="rounded-full object-cover ring-2 ring-purple-500/30" />
                   <div className="flex-1 min-w-0">
                     <div className="flex items-center gap-2">
                       <p className="font-semibold text-foreground text-sm">{t('testimonial_2_name')}</p>
@@ -1112,7 +1112,7 @@ export default function LandingPage() {
 
                 {/* Author */}
                 <div className="flex items-center gap-3 pt-5 border-t border-border/50">
-                  <Image src="https://pechehisgrjqohnsegod.supabase.co/storage/v1/object/public/assets/avatar-amina.png" alt={t('testimonial_3_name')} width={44} height={44} className="rounded-full object-cover ring-2 ring-purple-500/20" />
+                  <Image src="https://zlfpphjlpttfjhvdkadu.supabase.co/storage/v1/object/public/assets/avatar-amina.png" alt={t('testimonial_3_name')} width={44} height={44} className="rounded-full object-cover ring-2 ring-purple-500/20" />
                   <div className="flex-1 min-w-0">
                     <div className="flex items-center gap-2">
                       <p className="font-semibold text-foreground text-sm">{t('testimonial_3_name')}</p>
